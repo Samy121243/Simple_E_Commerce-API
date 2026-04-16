@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dell\\Desktop\\Api_Course2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\extentions\\customjwtauthextentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\extentions\\customjwtauthextentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\api_course2.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\api_course2.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\data\\appdncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\data\\appdncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\data\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\data\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\data\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\data\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\data\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\data\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\data\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\data\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\api_course2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\api_course2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\dto\\itemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\dto\\itemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\repositry\\categoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\repositry\\categoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\repositry\\icategortyrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\repositry\\icategortyrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\migrations\\20260304194034_update4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\migrations\\20260304194034_update4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|c:\\users\\dell\\desktop\\api_course2\\api_course2\\migrations\\20260306184426_mig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA798D2-A10F-503B-2842-48C7CD80871C}|Api_Course2\\Api_Course2.csproj|solutionrelative:api_course2\\migrations\\20260306184426_mig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomJwtAuthExtentions.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Extentions\\CustomJwtAuthExtentions.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Extentions\\CustomJwtAuthExtentions.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Extentions\\CustomJwtAuthExtentions.cs",
+              "RelativeToolTip": "Api_Course2\\Extentions\\CustomJwtAuthExtentions.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAADwv0AAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T17:37:52.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Program.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Program.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Program.cs",
+              "RelativeToolTip": "Api_Course2\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAqwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T17:22:13.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\appsettings.json",
+              "RelativeDocumentMoniker": "Api_Course2\\appsettings.json",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\appsettings.json",
+              "RelativeToolTip": "Api_Course2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-06T00:51:47.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Api_Course2\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T15:02:21.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Api_Course2\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:56:50.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Api_Course2\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwFwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:02:54.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Api_Course2.http",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Api_Course2.http",
+              "RelativeDocumentMoniker": "Api_Course2\\Api_Course2.http",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Api_Course2.http",
+              "RelativeToolTip": "Api_Course2\\Api_Course2.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-07T14:32:19.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\DTO\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "Api_Course2\\DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:34:27.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\DTO\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\DTO\\RegisterDTO.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\DTO\\RegisterDTO.cs",
+              "RelativeToolTip": "Api_Course2\\DTO\\RegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:34:23.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDnContext.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Data\\AppDnContext.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Data\\AppDnContext.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Data\\AppDnContext.cs",
+              "RelativeToolTip": "Api_Course2\\Data\\AppDnContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T19:21:52.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Data\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Data\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Data\\Models\\AppUser.cs",
+              "RelativeToolTip": "Api_Course2\\Data\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:57:43.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Api_Course2\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Api_Course2\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-07T14:31:54.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Data\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Data\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Data\\Models\\Order.cs",
+              "RelativeToolTip": "Api_Course2\\Data\\Models\\Order.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T14:56:14.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Data\\Models\\Item.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Data\\Models\\Item.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Data\\Models\\Item.cs",
+              "RelativeToolTip": "Api_Course2\\Data\\Models\\Item.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T19:04:07.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Data\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Data\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Data\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Api_Course2\\Data\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T14:56:26.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260306184426_Mig.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Migrations\\20260306184426_Mig.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Migrations\\20260306184426_Mig.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Migrations\\20260306184426_Mig.cs",
+              "RelativeToolTip": "Api_Course2\\Migrations\\20260306184426_Mig.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T18:44:26.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Api_Course2.csproj",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Api_Course2.csproj",
+              "RelativeDocumentMoniker": "Api_Course2\\Api_Course2.csproj",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Api_Course2.csproj",
+              "RelativeToolTip": "Api_Course2\\Api_Course2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-06T18:15:05.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Controllers\\ItemsController.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Controllers\\ItemsController.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Controllers\\ItemsController.cs",
+              "RelativeToolTip": "Api_Course2\\Controllers\\ItemsController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAwwH4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T19:13:49.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "itemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\DTO\\itemDTO.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\DTO\\itemDTO.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\DTO\\itemDTO.cs",
+              "RelativeToolTip": "Api_Course2\\DTO\\itemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T19:29:48.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CategoryRepo.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Repositry\\CategoryRepo.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Repositry\\CategoryRepo.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Repositry\\CategoryRepo.cs",
+              "RelativeToolTip": "Api_Course2\\Repositry\\CategoryRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwCoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T17:57:59.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ICategortyRepo.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Repositry\\ICategortyRepo.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Repositry\\ICategortyRepo.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Repositry\\ICategortyRepo.cs",
+              "RelativeToolTip": "Api_Course2\\Repositry\\ICategortyRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:38:47.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260304194034_update4.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Migrations\\20260304194034_update4.cs",
+              "RelativeDocumentMoniker": "Api_Course2\\Migrations\\20260304194034_update4.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\Api_Course2\\Api_Course2\\Migrations\\20260304194034_update4.cs",
+              "RelativeToolTip": "Api_Course2\\Migrations\\20260304194034_update4.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T19:40:34.584Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
